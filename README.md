@@ -89,3 +89,7 @@ Mantiene reti salvate e impostazioni; richiede la tabella a due slot OTA.
 Il canale Debug e il file manuale restano alla versione precedente. Questo e
 un binario APP per OTA, non l'immagine completa per il primo flash USB.
 
+Collaudo reale del 3 dicembre 2026: 1.0.6-release -> 1.0.7-release automatico
+completato sul modulo USB, progresso 100%, riavvio e hash ELF verificati.
+Rete Wi-Fi, IP e ID conservati. Nessun caricamento USB della nuova immagine.
+
