@@ -2,8 +2,8 @@
 
 Repository pubblico destinato esclusivamente agli aggiornamenti firmware.
 
-- `automatico.json`: Debug 1.0.6 e Release 1.0.8, separati per profilo firmware.
-- `manuale.json`: aggiornamento su richiesta, indipendente dai canali automatici.
+- `automatico.json`: Debug 1.0.6 e Release 1.0.10, separati per profilo firmware.
+- `manuale.json`: versione 1.0.10 Release su richiesta, indipendente dai canali automatici.
 - `una_esp8684_mesh_fissa_1.0.6.bin`: APP ESP8684/ESP32-C2, versione `1.0.6-debug`.
 
 ## Versione 1.0.6
@@ -107,4 +107,23 @@ Collaudo reale del 3 dicembre 2026: aggiornamento automatico 1.0.7 -> 1.0.8
 riuscito sul modulo di prova, con hash ELF e cambio slot verificati.
 Rete e ID conservati. Test browser mobile/desktop e salvataggio/rimozione
 scenario disabilitato superati, senza comandi ai rele e senza aggiornare slave.
+
+## 1.0.10 Release
+
+Scenari distinti per ruolo: Wi-Fi luci/prese con Accendi/Spegni tutto,
+Wi-Fi tapparella con Apri/Chiudi tutto, gateway con tutti gli scenari globali.
+I miei scenari sempre disponibile. Asset web versionati contro cache obsolete.
+Rimosse le diciture di simulazione e il titolo Azioni vuoto nella vista desktop.
+In modalita automatica i dettagli del file manuale sono nascosti mantenendo
+gli allineamenti; il canale automatico e visibile solo in Debug.
+
+La stessa APP viene offerta dal canale automatico Release e dal file manuale.
+Debug rimane invariato alla 1.0.6. Il binario pubblico non include password Wi-Fi.
+Conserva impostazioni esistenti, richiede il layout a due slot OTA.
+Per il primo flash serve invece il pacchetto completo distribuito separatamente.
+
+Base applicativa provata sul modulo USB come 1.0.9: flash da zero, AP
+UNASmartHome-C24404, 192.168.4.1, webserver e avvio verificati.
+La 1.0.10 distingue questa consegna con una nuova numerazione.
+La pubblicazione non attesta l'avvenuta installazione automatica sui dispositivi.
 
