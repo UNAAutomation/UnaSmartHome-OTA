@@ -2,7 +2,7 @@
 
 Repository pubblico destinato esclusivamente agli aggiornamenti firmware.
 
-- `automatico.json`: Debug abilitato per il collaudo 1.0.6; Release disabilitato.
+- `automatico.json`: Debug 1.0.6 e Release 1.0.7, separati per profilo firmware.
 - `manuale.json`: aggiornamento su richiesta, indipendente dai canali automatici.
 - `una_esp8684_mesh_fissa_1.0.6.bin`: APP ESP8684/ESP32-C2, versione `1.0.6-debug`.
 
@@ -79,3 +79,13 @@ cache o un servizio OTA dedicato. Non incorporare token privati nel firmware.
 Il campo `sha256` documenta l'impronta del file pubblicato; il firmware attuale
 valida l'immagine ESP e il canale/versione, ma non confronta questo campo del
 manifest. Non sostituisce una firma digitale del produttore.
+## 1.0.7 Release
+
+Canale automatico Release per ESP8684/ESP32-C2, senza DEBUG_MODE e TEST_MODE.
+Include configurazione AP e associazione Wi-Fi corretta, default timer 30 secondi,
+controlli di laboratorio nascosti e Sleep Wi-Fi opzionale, disattivato di default.
+Mantiene reti salvate e impostazioni; richiede la tabella a due slot OTA.
+
+Il canale Debug e il file manuale restano alla versione precedente. Questo e
+un binario APP per OTA, non l'immagine completa per il primo flash USB.
+

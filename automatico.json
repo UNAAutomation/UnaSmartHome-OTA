@@ -10,9 +10,10 @@
     "sha256": "3cf79fc268d7226c02e46385ca5e2f461f6598f9aa49d2d8e8fb663d9287d4b1"
   },
   "release": {
-    "enabled": false,
-    "version": "1.0.0",
-    "date": "2026-11-26",
-    "file": "una_esp8684_release_auto_1.0.0.bin"
+    "enabled": true,
+    "version": "1.0.7",
+    "date": "2026-12-03",
+    "file": "una_esp8684_release_auto_1.0.7.bin",
+    "sha256": "5325084836d7cbbcea7c09e3c987daa46060b2328a524fbe4799e5184ee949b6"
   }
 }
