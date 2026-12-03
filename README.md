@@ -2,8 +2,8 @@
 
 Repository pubblico destinato esclusivamente agli aggiornamenti firmware.
 
-- `automatico.json`: Debug 1.0.6 e Release 1.0.10, separati per profilo firmware.
-- `manuale.json`: versione 1.0.10 Release su richiesta, indipendente dai canali automatici.
+- `automatico.json`: Debug 1.0.6 e Release 1.0.14, separati per profilo firmware.
+- `manuale.json`: versione 1.0.14 Release su richiesta, indipendente dai canali automatici.
 - `una_esp8684_mesh_fissa_1.0.6.bin`: APP ESP8684/ESP32-C2, versione `1.0.6-debug`.
 
 ## Versione 1.0.6
@@ -126,4 +126,33 @@ Base applicativa provata sul modulo USB come 1.0.9: flash da zero, AP
 UNASmartHome-C24404, 192.168.4.1, webserver e avvio verificati.
 La 1.0.10 distingue questa consegna con una nuova numerazione.
 La pubblicazione non attesta l'avvenuta installazione automatica sui dispositivi.
+
+## 1.0.14 Release
+
+Include le modifiche locali 1.0.11-1.0.14: viola e giallo per entrambi i LED,
+Sleep solo sui nodi mesh, nuova scheda 2 luci (cassetta di derivazione).
+Solo la cassetta consente Pulsante/Interruttore; in Interruttore il rele segue
+il livello dell'ingresso. Gli ID delle schede precedenti restano invariati;
+il nuovo tipo usa 2light_junction e richiede un gateway aggiornato per la mesh.
+
+Sulla cassetta 5 cicli completi sullo stesso ingresso entro il primo minuto
+dall'accensione aprono l'AP senza cancellazione, non un reset di fabbrica.
+Le pressioni lunghe sono disabilitate su questa variante. AP 192.168.4.1.
+
+Caricamento Sistema corretto: trasporto HTTP nativo ESP-IDF, errori di invio
+propagati, scansione precedente interrotta per servire una nuova pagina,
+buffer radio adeguati solo in Wi-Fi autonomo. Profilo gateway/mesh invariato.
+Script Sistema separato, compresso e versionato; HTML ridotto di circa il 37%.
+Overlay riavvio e funzioni della pagina conservati.
+
+APP caricata via USB sul modulo ESP8684H4X, Wi-Fi autonomo, 2 luci, con hash
+e impostazioni conservate verificati. 8/8 aperture reali desktop/mobile a cache
+vuota complete, piu navigazione e ricerca Wi-Fi iniziale/manuale verificate.
+Sequenza cassetta verificata via software, non con pulsanti fisici.
+Il profilo gateway BLE e il nuovo sottotipo mesh non hanno una nuova verifica
+RF in questa consegna. L'immagine completa da zero e distribuita separatamente.
+
+Release automatico e manuale usano la stessa APP 1.0.14. Debug resta 1.0.6.
+Nessuna password router incorporata; impostazioni e scelta Manuale gia salvate
+restano rispettate. La pubblicazione non dimostra l'installazione OTA sui nodi.
 
