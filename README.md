@@ -2,7 +2,7 @@
 
 Repository pubblico destinato esclusivamente agli aggiornamenti firmware.
 
-- `automatico.json`: Debug 1.0.6 e Release 1.0.7, separati per profilo firmware.
+- `automatico.json`: Debug 1.0.6 e Release 1.0.8, separati per profilo firmware.
 - `manuale.json`: aggiornamento su richiesta, indipendente dai canali automatici.
 - `una_esp8684_mesh_fissa_1.0.6.bin`: APP ESP8684/ESP32-C2, versione `1.0.6-debug`.
 
@@ -92,4 +92,14 @@ un binario APP per OTA, non l'immagine completa per il primo flash USB.
 Collaudo reale del 3 dicembre 2026: 1.0.6-release -> 1.0.7-release automatico
 completato sul modulo USB, progresso 100%, riavvio e hash ELF verificati.
 Rete Wi-Fi, IP e ID conservati. Nessun caricamento USB della nuova immagine.
+
+## 1.0.8 Release
+
+Scelta del tipo dispositivo disponibile anche in Release. Scenari abilitati
+su gateway e dispositivi Wi-Fi autonomi, con catalogo locale e salvataggio.
+Ripristino rele attivo nelle nuove configurazioni, escluse le tapparelle.
+Le scelte di ripristino gia salvate vengono mantenute.
+
+Build ESP8684/ESP32-C2 e test host verificati; nessuna password Wi-Fi di
+collaudo incorporata nel binario pubblico. Debug e manuale restano invariati.
 
