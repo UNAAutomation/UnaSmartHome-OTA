@@ -103,3 +103,8 @@ Le scelte di ripristino gia salvate vengono mantenute.
 Build ESP8684/ESP32-C2 e test host verificati; nessuna password Wi-Fi di
 collaudo incorporata nel binario pubblico. Debug e manuale restano invariati.
 
+Collaudo reale del 3 dicembre 2026: aggiornamento automatico 1.0.7 -> 1.0.8
+riuscito sul modulo di prova, con hash ELF e cambio slot verificati.
+Rete e ID conservati. Test browser mobile/desktop e salvataggio/rimozione
+scenario disabilitato superati, senza comandi ai rele e senza aggiornare slave.
+
