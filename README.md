@@ -156,3 +156,25 @@ Release automatico e manuale usano la stessa APP 1.0.14. Debug resta 1.0.6.
 Nessuna password router incorporata; impostazioni e scelta Manuale gia salvate
 restano rispettate. La pubblicazione non dimostra l'installazione OTA sui nodi.
 
+## 1.0.15 Release
+
+Corregge la riconnessione alla rete salvata dopo il riavvio: tre tentativi
+all'avvio, disconnessioni volontarie ignorate, configurazione conservata
+anche quando la prima ricerca non trova il router. La correzione e stata
+provata sul modulo USB con tre riavvii e impostazioni/ID invariati.
+
+Procedure fisiche standard aggiornate a 10 secondi per la manutenzione,
+20 secondi per armare il reset e ulteriori 20 secondi per eseguirlo.
+Il gateway apre anche il pairing BLE durante la manutenzione fisica e
+termina la procedura dopo la configurazione e persistenza del nuovo nodo.
+Gli slave BLE non associati restano disponibili al provisioning del gateway.
+Gli ID devono essere univoci; i nodi gia associati non vengono riassegnati.
+La variante cassetta mantiene la propria sequenza separata di 5 cicli.
+
+Canale automatico Release e manifest manuale aggiornati alla stessa APP.
+Debug invariato alla 1.0.6. Nessuna password router incorporata.
+Il primo avvio dopo un flash completo e in AP su 192.168.4.1; per gli
+aggiornamenti APP le impostazioni esistenti vengono conservate.
+La pubblicazione non attesta l'installazione sugli slave ne una nuova
+qualifica RF del pairing BLE.
+

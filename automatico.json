@@ -11,9 +11,9 @@
   },
   "release": {
     "enabled": true,
-    "version": "1.0.14",
-    "date": "2026-12-03",
-    "file": "una_esp8684_release_auto_1.0.14.bin",
-    "sha256": "85e79566a20d4771605e44f98d585ab7bd8fae82fea5d227dc0d4b7881e0ac7d"
+    "version": "1.0.15",
+    "date": "2026-12-04",
+    "file": "una_esp8684_release_auto_1.0.15.bin",
+    "sha256": "5cfd506ce70fec334a7eb488bdbb1aed2aa6499803e9995719f66298a78cc134"
   }
 }
