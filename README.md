@@ -178,3 +178,26 @@ aggiornamenti APP le impostazioni esistenti vengono conservate.
 La pubblicazione non attesta l'installazione sugli slave ne una nuova
 qualifica RF del pairing BLE.
 
+## 1.0.16 Release
+
+Include le correzioni locali del primo accesso AP e del captive portal:
+la pagina Wi-Fi resta la destinazione iniziale finche non viene salvata una
+rete o scelto esplicitamente Vai al menu principale. Le sole visite e i
+controlli automatici del sistema non consumano piu il primo accesso.
+DNS anticipato e avvio HTTP senza attesa di stabilita STA in modalita AP;
+la sequenza di stabilizzazione della connessione STA resta invariata.
+Nuova diagnostica /api/v1/diagnostics/portal con contatori, esiti di invio e
+ultimi probe distinti per IP locale. Nessun URL privato o User-Agent completo
+memorizzato. La comparsa dell'avviso sul Samsung e stata confermata dall'utente;
+non e una garanzia per tutti i sistemi operativi o tutte le condizioni.
+
+Pairing riuscito: lampeggio viola su entrambi i LED per 10 secondi, poi ritorno
+normale; priorita all'avviso rosso di reset. Non altera rele o colori salvati.
+I test host coprono durata, ripristino, nuovi eventi e rollover del timer;
+il comportamento visivo e il pairing RF multinodo restano da verificare.
+
+Le correzioni sono state caricate e provate come build USB locale 1.0.15.
+La 1.0.16 e una nuova compilazione per pubblicazione: non riflashata sul modulo
+USB in questa consegna. L'immagine completa per il primo flash e fornita a parte.
+Canali automatico Release e manuale aggiornati; Debug invariato alla 1.0.6.
+
