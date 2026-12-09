@@ -2,9 +2,27 @@
 
 Repository pubblico destinato esclusivamente agli aggiornamenti firmware.
 
-- `automatico.json`: Debug 1.0.6 e Release 1.0.14, separati per profilo firmware.
-- `manuale.json`: versione 1.0.14 Release su richiesta, indipendente dai canali automatici.
+- `automatico.json`: Debug 1.0.6 e Release 1.0.18, separati per profilo firmware.
+- `manuale.json`: versione 1.0.18 Release su richiesta, indipendente dai canali automatici.
 - `una_esp8684_mesh_fissa_1.0.6.bin`: APP ESP8684/ESP32-C2, versione `1.0.6-debug`.
+
+## Versione 1.0.18 Release
+
+Due slider indipendenti di intensita LED: 0..100% nella UI corrisponde al
+10..100% del colore scelto. Colori e intensita persistono separatamente.
+Con Spento lo slider e' disabilitato senza perdere il valore precedente.
+Rele' spento e lampeggi di manutenzione/reset/pairing restano invariati.
+
+Include le ottimizzazioni RAM/web e il profilo TLS GitHub P-256 del C2.
+Build, 43 runner host, 7 test Python e UI desktop/mobile verificati. Non e'
+una nuova qualifica hardware di LED, RAM HTTPS o RF multinodo: la pubblicazione
+non dimostra che un dispositivo abbia scaricato/installato l'aggiornamento.
+BLE e accesso web agli slave mantenuti; nessuna credenziale Wi-Fi incorporata.
+La rete BLE fissa contiene chiavi pubbliche di collaudo, non per produzione.
+
+APP 1.420.288 byte, 21.504 byte liberi nello slot previsto da 0x160000.
+SHA256: ff7b7b1d42b293a57caaf3c5b52b88af0104b8d2435fb726dd772b434918b44f.
+Release automatico e manuale aggiornati, Debug invariato alla 1.0.6.
 
 ## Versione 1.0.6
 
