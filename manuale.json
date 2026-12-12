@@ -3,8 +3,8 @@
   "product": "UnaSmartHome",
   "target": "esp32c2",
   "enabled": true,
-  "version": "1.0.18",
-  "date": "2026-12-09",
-  "file": "una_esp8684_release_auto_1.0.18.bin",
-  "sha256": "ff7b7b1d42b293a57caaf3c5b52b88af0104b8d2435fb726dd772b434918b44f"
+  "version": "1.0.24",
+  "date": "2026-12-12",
+  "file": "una_esp8684_release_manual_1.0.24.bin",
+  "sha256": "d21a500ae7f31a6b8bf396962f708493a4a7b808dbac8072827d70d19e73e6e0"
 }
